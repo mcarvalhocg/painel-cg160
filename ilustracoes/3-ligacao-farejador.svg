@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720">
+<rect x="0" y="0" width="1040" height="720" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#24292f" text-anchor="start" font-weight="bold">Farejador: EEPROM no painel ligado (5 V)</text>
+<text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="normal">Firmware farejador-93c66. Um divisor por sinal; o Pico só escuta</text>
+<rect x="60" y="120" width="180" height="530" rx="8" fill="#2b2f36" stroke="#111" stroke-width="2"/>
+<text x="150" y="150" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold">EEPROM</text>
+<text x="150" y="172" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle" font-weight="normal">na placa do painel</text>
+<rect x="800" y="120" width="180" height="530" rx="8" fill="#1b6e3c" stroke="#0b3d20" stroke-width="2"/>
+<text x="890" y="150" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold">Pico</text>
+<text x="890" y="172" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#d0f0dc" text-anchor="middle" font-weight="normal">pino físico (GPIO)</text>
+<polyline points="240,215 800,215" fill="none" stroke="#fff" stroke-width="10"/>
+<polyline points="240,215 800,215" fill="none" stroke="#d9730d" stroke-width="4" stroke-linejoin="round"/>
+<rect x="385.0" y="200.0" width="70" height="30" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="420" y="220" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="middle" font-weight="bold">10k</text>
+<polyline points="610,215 610,277" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="599.0" y="229.0" width="22" height="40" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="630" y="254" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">20k</text>
+<polyline points="596,277 624,277" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="601,283 619,283" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="606,289 614,289" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="610" cy="215" r="6" fill="#d9730d" stroke="none" stroke-width="2"/>
+<text x="225" y="221" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="end" font-weight="bold">1  CS</text>
+<text x="815" y="221" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="start" font-weight="bold">4  (GP2)</text>
+<text x="275" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="start" font-weight="normal">5 V</text>
+<text x="765" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="end" font-weight="normal">~3,3 V</text>
+<polyline points="240,307 800,307" fill="none" stroke="#fff" stroke-width="10"/>
+<polyline points="240,307 800,307" fill="none" stroke="#1f6feb" stroke-width="4" stroke-linejoin="round"/>
+<rect x="385.0" y="292.0" width="70" height="30" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="420" y="312" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="middle" font-weight="bold">10k</text>
+<polyline points="610,307 610,369" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="599.0" y="321.0" width="22" height="40" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="630" y="346" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">20k</text>
+<polyline points="596,369 624,369" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="601,375 619,375" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="606,381 614,381" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="610" cy="307" r="6" fill="#1f6feb" stroke="none" stroke-width="2"/>
+<text x="225" y="313" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="end" font-weight="bold">2  CLK</text>
+<text x="815" y="313" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="start" font-weight="bold">5  (GP3)</text>
+<text x="275" y="297" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="start" font-weight="normal">5 V</text>
+<text x="765" y="297" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="end" font-weight="normal">~3,3 V</text>
+<polyline points="240,399 800,399" fill="none" stroke="#fff" stroke-width="10"/>
+<polyline points="240,399 800,399" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linejoin="round"/>
+<rect x="385.0" y="384.0" width="70" height="30" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="420" y="404" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="middle" font-weight="bold">10k</text>
+<polyline points="610,399 610,461" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="599.0" y="413.0" width="22" height="40" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="630" y="438" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">20k</text>
+<polyline points="596,461 624,461" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="601,467 619,467" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="606,473 614,473" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="610" cy="399" r="6" fill="#1a7f37" stroke="none" stroke-width="2"/>
+<text x="225" y="405" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="end" font-weight="bold">3  DI</text>
+<text x="815" y="405" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="start" font-weight="bold">6  (GP4)</text>
+<text x="275" y="389" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="start" font-weight="normal">5 V</text>
+<text x="765" y="389" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="end" font-weight="normal">~3,3 V</text>
+<polyline points="240,491 800,491" fill="none" stroke="#fff" stroke-width="10"/>
+<polyline points="240,491 800,491" fill="none" stroke="#8250df" stroke-width="4" stroke-linejoin="round"/>
+<rect x="385.0" y="476.0" width="70" height="30" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="420" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="middle" font-weight="bold">10k</text>
+<polyline points="610,491 610,553" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="599.0" y="505.0" width="22" height="40" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="630" y="530" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">20k</text>
+<polyline points="596,553 624,553" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="601,559 619,559" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="606,565 614,565" fill="none" stroke="#24292f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="610" cy="491" r="6" fill="#8250df" stroke="none" stroke-width="2"/>
+<text x="225" y="497" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="end" font-weight="bold">4  DO</text>
+<text x="815" y="497" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="start" font-weight="bold">7  (GP5)</text>
+<text x="275" y="481" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="start" font-weight="normal">5 V</text>
+<text x="765" y="481" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" text-anchor="end" font-weight="normal">~3,3 V</text>
+<polyline points="240,590 800,590" fill="none" stroke="#fff" stroke-width="10"/>
+<polyline points="240,590 800,590" fill="none" stroke="#24292f" stroke-width="4" stroke-linejoin="round"/>
+<text x="225" y="596" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="end" font-weight="bold">5  GND</text>
+<text x="815" y="596" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="start" font-weight="bold">8  (GND)</text>
+<polyline points="240,630 330,630" fill="none" stroke="#fff" stroke-width="10"/>
+<polyline points="240,630 330,630" fill="none" stroke="#cf222e" stroke-width="4" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="225" y="636" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="end" font-weight="bold">8  VCC</text>
+<text x="342" y="636" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#cf222e" text-anchor="start" font-weight="bold">✕  não ligar ao Pico (isolar a ponta)</text>
+<text x="60" y="692" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="bold">Ordem: USB do Pico primeiro, painel depois. Para desligar: painel primeiro, USB depois.</text>
+</svg>

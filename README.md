@@ -10,6 +10,7 @@
 | `farejador-93c66/` | Farejador passivo do barramento e gerador de pulsos de velocidade; `teste.c` testa o decodificador no PC |
 | `farejador-93c66/capturas/` | Logs obtidos com o painel ligado |
 | `dumps/` | Dumps das duas EEPROMs e mapa da memória (`dumps/LEIA-ME.md`) |
+| `ilustracoes/` | Desenhos das ligações, dos pinos e dos dados extraídos dos PDFs ([ver](ilustracoes/LEIA-ME.md)) |
 
 Ficam fora do repositório: fotos, manual de serviços, diagramas, pinagem em PDF e manual do MCU (R01UH0009EJ0300, Renesas 78K0/Dx2).
 

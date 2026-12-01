@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect x="0" y="0" width="760" height="440" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#24292f" text-anchor="start" font-weight="bold">EEPROM 93C66: pinos e orientação</text>
+<text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="normal">Com o texto de pé, a bolinha do pino 1 fica embaixo, à esquerda</text>
+<rect x="250" y="170" width="260" height="130" rx="8" fill="#2b2f36" stroke="#111" stroke-width="2"/>
+<text x="380" y="228" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e6e6e6" text-anchor="middle" font-weight="bold">D195</text>
+<text x="380" y="260" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e6e6e6" text-anchor="middle" font-weight="bold">C66</text>
+<circle cx="272" cy="278" r="8" fill="#e6e6e6" stroke="none" stroke-width="2"/>
+<rect x="282" y="300" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="282" y="146" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="342" y="300" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="342" y="146" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="402" y="300" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="402" y="146" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="462" y="300" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<rect x="462" y="146" width="16" height="24" rx="0" fill="#c9d1d9" stroke="#24292f" stroke-width="2"/>
+<text x="290" y="348" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">1</text>
+<text x="290" y="370" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d9730d" text-anchor="middle" font-weight="bold">CS</text>
+<text x="350" y="348" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">2</text>
+<text x="350" y="370" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f6feb" text-anchor="middle" font-weight="bold">CLK</text>
+<text x="410" y="348" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">3</text>
+<text x="410" y="370" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1a7f37" text-anchor="middle" font-weight="bold">DI</text>
+<text x="470" y="348" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">4</text>
+<text x="470" y="370" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8250df" text-anchor="middle" font-weight="bold">DO</text>
+<text x="290" y="116" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">8</text>
+<text x="290" y="137" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#cf222e" text-anchor="middle" font-weight="bold">VCC</text>
+<text x="350" y="116" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">7</text>
+<text x="350" y="137" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#57606a" text-anchor="middle" font-weight="bold">–</text>
+<text x="410" y="116" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">6</text>
+<text x="410" y="137" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#57606a" text-anchor="middle" font-weight="bold">–</text>
+<text x="470" y="116" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#24292f" text-anchor="middle" font-weight="bold">5</text>
+<text x="470" y="137" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="middle" font-weight="bold">GND</text>
+<text x="30" y="412" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">Pinos 6 e 7: não ligar ao Pico. VCC com o painel ligado: 5 V. Leitura fora da placa: 3,3 V.</text>
+</svg>

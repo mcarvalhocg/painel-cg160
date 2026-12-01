@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690">
+<rect x="0" y="0" width="1000" height="690" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#24292f" text-anchor="start" font-weight="bold">Chicote do painel: sinais e cores</text>
+<text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="normal">Redesenhado do diagrama elétrico CG 160 Fan ESDi / Titan EX (2015). Pino: PDF de pinagem Titan 2017 / Fan 2018</text>
+<text x="50" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="bold">Pino</text>
+<text x="130" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="bold">Sinal no diagrama</text>
+<text x="340" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="bold">Função</text>
+<text x="580" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="bold">Fio</text>
+<text x="740" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="bold">Cor (principal/listra)</text>
+<rect x="40" y="122" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="146" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">1</text>
+<text x="130" y="146" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">BATT BACK UP</text>
+<text x="340" y="146" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">12 V da bateria</text>
+<rect x="580" y="133" width="130" height="14" rx="3" fill="#cf222e" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="137" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="137" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="137" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="137" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="137" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="146" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">VM/BR  vermelho/branco</text>
+<text x="50" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">2</text>
+<text x="130" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">IGN</text>
+<text x="340" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">12 V pós-chave</text>
+<rect x="580" y="171" width="130" height="14" rx="3" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="740" y="184" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">PT  preto</text>
+<rect x="40" y="198" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="222" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">3</text>
+<text x="130" y="222" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">SP SENSOR IGN</text>
+<text x="340" y="222" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">alimenta o sensor VS</text>
+<rect x="580" y="209" width="130" height="14" rx="3" fill="#f6f8fa" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="213" width="14" height="6" rx="0" fill="#2da44e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="213" width="14" height="6" rx="0" fill="#2da44e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="213" width="14" height="6" rx="0" fill="#2da44e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="213" width="14" height="6" rx="0" fill="#2da44e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="213" width="14" height="6" rx="0" fill="#2da44e" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="222" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">BR/VD  branco/verde</text>
+<text x="50" y="260" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">4</text>
+<text x="130" y="260" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">GND</text>
+<text x="340" y="260" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">terra</text>
+<rect x="580" y="247" width="130" height="14" rx="3" fill="#2da44e" stroke="#24292f" stroke-width="1"/>
+<text x="740" y="260" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">VD  verde</text>
+<rect x="40" y="274" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="298" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">11</text>
+<text x="130" y="298" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">FI WARN</text>
+<text x="340" y="298" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">luz da injeção</text>
+<rect x="580" y="285" width="130" height="14" rx="3" fill="#f6f8fa" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="289" width="14" height="6" rx="0" fill="#1f6feb" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="289" width="14" height="6" rx="0" fill="#1f6feb" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="289" width="14" height="6" rx="0" fill="#1f6feb" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="289" width="14" height="6" rx="0" fill="#1f6feb" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="289" width="14" height="6" rx="0" fill="#1f6feb" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="298" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">BR/AZ  branco/azul</text>
+<text x="50" y="336" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">12</text>
+<text x="130" y="336" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">HIGH BEAM</text>
+<text x="340" y="336" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">farol alto</text>
+<rect x="580" y="323" width="130" height="14" rx="3" fill="#1f6feb" stroke="#24292f" stroke-width="1"/>
+<text x="740" y="336" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">AZ  azul</text>
+<rect x="40" y="350" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">13/14</text>
+<text x="130" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">WINKER R</text>
+<text x="340" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">seta direita</text>
+<rect x="580" y="361" width="130" height="14" rx="3" fill="#8fd3e8" stroke="#24292f" stroke-width="1"/>
+<text x="740" y="374" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">AC  azul-claro</text>
+<text x="50" y="412" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">13/14</text>
+<text x="130" y="412" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">WINKER L</text>
+<text x="340" y="412" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">seta esquerda</text>
+<rect x="580" y="399" width="130" height="14" rx="3" fill="#f0883e" stroke="#24292f" stroke-width="1"/>
+<text x="740" y="412" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">LR  laranja</text>
+<rect x="40" y="426" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="450" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">15</text>
+<text x="130" y="450" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">NEUTRAL</text>
+<text x="340" y="450" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">neutro</text>
+<rect x="580" y="437" width="130" height="14" rx="3" fill="#a4d037" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="441" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="441" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="441" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="441" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="441" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="450" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">VC/VM  verde-claro/vermelho</text>
+<text x="50" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">16</text>
+<text x="130" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">ALC</text>
+<text x="340" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">indicador ALC</text>
+<rect x="580" y="475" width="130" height="14" rx="3" fill="#e85aad" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="479" width="14" height="6" rx="0" fill="#f2d024" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="479" width="14" height="6" rx="0" fill="#f2d024" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="479" width="14" height="6" rx="0" fill="#f2d024" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="479" width="14" height="6" rx="0" fill="#f2d024" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="479" width="14" height="6" rx="0" fill="#f2d024" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="488" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">RS/AM  rosa/amarelo</text>
+<rect x="40" y="502" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="526" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">17</text>
+<text x="130" y="526" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">SP PULSE</text>
+<text x="340" y="526" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">pulsos de velocidade</text>
+<rect x="580" y="513" width="130" height="14" rx="3" fill="#e85aad" stroke="#24292f" stroke-width="1"/>
+<text x="740" y="526" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">RS  rosa</text>
+<text x="50" y="564" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">18</text>
+<text x="130" y="564" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">FUEL UNIT</text>
+<text x="340" y="564" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">boia</text>
+<rect x="580" y="551" width="130" height="14" rx="3" fill="#f2d024" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="555" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="555" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="555" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="555" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="555" width="14" height="6" rx="0" fill="#f6f8fa" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="564" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">AM/BR  amarelo/branco</text>
+<rect x="40" y="578" width="920" height="36" rx="0" fill="#f6f8fa" stroke="none" stroke-width="2"/>
+<text x="50" y="602" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">19</text>
+<text x="130" y="602" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">TACHO</text>
+<text x="340" y="602" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">RPM (da ECM)</text>
+<rect x="580" y="589" width="130" height="14" rx="3" fill="#1f6feb" stroke="#24292f" stroke-width="1"/>
+<rect x="588" y="593" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="613" y="593" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="638" y="593" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="663" y="593" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<rect x="688" y="593" width="14" height="6" rx="0" fill="#cf222e" stroke="#24292f" stroke-width="0.5"/>
+<text x="740" y="602" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">AZ/VM  azul/vermelho</text>
+<text x="50" y="662" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="normal">Associação pino × cor feita pela função. Ainda não medida no chicote; a ordem no diagrama não indica a posição física.</text>
+</svg>

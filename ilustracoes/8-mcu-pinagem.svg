@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1080" viewBox="0 0 1060 1080">
+<rect x="0" y="0" width="1060" height="1080" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#24292f" text-anchor="start" font-weight="bold">MCU µPD78F0838: pinagem (LQFP-80)</text>
+<text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="normal">Redesenhado do manual R01UH0009EJ0300 Rev. 3.00, pág. 22; funções alternativas resumidas</text>
+<rect x="250" y="300" width="560" height="560" rx="8" fill="#2b2f36" stroke="#111" stroke-width="2"/>
+<circle cx="284" cy="334" r="12" fill="#2b2f36" stroke="#e6e6e6" stroke-width="2"/>
+<text x="530.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#e6e6e6" text-anchor="middle" font-weight="bold">µPD78F0838</text>
+<text x="530.0" y="614.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#c9d1d9" text-anchor="middle" font-weight="normal">vista de cima, pino 1 no alto à esquerda</text>
+<text x="240" y="328.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">SMVSS</text>
+<text x="258" y="327.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">1</text>
+<text x="278.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 278.5 870)">P60/SCL0</text>
+<text x="273.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">21</text>
+<text x="820" y="328.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">AVSS</text>
+<text x="802" y="327.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">60</text>
+<text x="278.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 278.5 290)">P93/SEG35</text>
+<text x="273.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">80</text>
+<text x="240" y="355.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">SMVDD</text>
+<text x="258" y="354.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">2</text>
+<text x="305.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 305.5 870)">P61/SDA0</text>
+<text x="300.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">22</text>
+<text x="820" y="355.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">AVREF</text>
+<text x="802" y="354.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">59</text>
+<text x="305.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 305.5 290)">P92/SEG34</text>
+<text x="300.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">79</text>
+<text x="240" y="382.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P94/SEG36</text>
+<text x="258" y="381.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">3</text>
+<text x="332.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 332.5 870)">P10/SCK10/TxD61</text>
+<text x="327.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">23</text>
+<text x="820" y="382.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">COM0</text>
+<text x="802" y="381.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">58</text>
+<text x="332.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 332.5 290)">P91/SEG33</text>
+<text x="327.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">78</text>
+<text x="240" y="409.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P95/SEG37</text>
+<text x="258" y="408.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">4</text>
+<text x="359.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 359.5 870)">P11/SI10/RxD61</text>
+<text x="354.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">24</text>
+<text x="820" y="409.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">COM1</text>
+<text x="802" y="408.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">57</text>
+<text x="359.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 359.5 290)">P90/SEG32</text>
+<text x="354.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">77</text>
+<text x="240" y="436.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P96/SEG38</text>
+<text x="258" y="435.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">5</text>
+<text x="386.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 386.5 870)">P12/SO10</text>
+<text x="381.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">25</text>
+<text x="820" y="436.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">COM2</text>
+<text x="802" y="435.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">56</text>
+<text x="386.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 386.5 290)">P87/SEG31</text>
+<text x="381.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">76</text>
+<text x="240" y="463.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P97/SEG39</text>
+<text x="258" y="462.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">6</text>
+<text x="413.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 413.5 870)">P17/INTP0</text>
+<text x="408.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">26</text>
+<text x="820" y="463.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">COM3</text>
+<text x="802" y="462.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">55</text>
+<text x="413.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 413.5 290)">P86/SEG30</text>
+<text x="408.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">75</text>
+<text x="240" y="490.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P73/SGO/BUZ</text>
+<text x="258" y="489.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">7</text>
+<text x="440.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 440.5 870)">P77/SSI11</text>
+<text x="435.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">27</text>
+<text x="820" y="490.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">SEG0</text>
+<text x="802" y="489.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">54</text>
+<text x="440.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 440.5 290)">P85/SEG29</text>
+<text x="435.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">74</text>
+<text x="240" y="517.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P72/SGOA/PCL</text>
+<text x="258" y="516.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">8</text>
+<text x="467.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 467.5 870)">P76/SO11</text>
+<text x="462.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">28</text>
+<text x="820" y="517.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">SEG1</text>
+<text x="802" y="516.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">53</text>
+<text x="467.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 467.5 290)">P84/SEG28</text>
+<text x="462.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">73</text>
+<text x="240" y="544.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P120/EXLVI</text>
+<text x="258" y="543.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">9</text>
+<text x="494.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 494.5 870)">P75/SI11</text>
+<text x="489.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">29</text>
+<text x="820" y="544.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">SEG2</text>
+<text x="802" y="543.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">52</text>
+<text x="494.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 494.5 290)">P83/SEG27</text>
+<text x="489.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">72</text>
+<text x="240" y="571.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P71/&lt;TxD60&gt;</text>
+<text x="258" y="570.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">10</text>
+<text x="521.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 521.5 870)">P74/SCK11</text>
+<text x="516.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">30</text>
+<text x="820" y="571.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">SEG3</text>
+<text x="802" y="570.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">51</text>
+<text x="521.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 521.5 290)">P82/SEG26</text>
+<text x="516.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">71</text>
+<text x="240" y="598.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P70/&lt;RxD60&gt;</text>
+<text x="258" y="597.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">11</text>
+<text x="548.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 548.5 870)">P13/SEG23/TxD60</text>
+<text x="543.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">31</text>
+<text x="820" y="598.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P30/SEG4</text>
+<text x="802" y="597.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">50</text>
+<text x="548.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 548.5 290)">P81/SEG25</text>
+<text x="543.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">70</text>
+<text x="240" y="625.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" text-anchor="end" font-weight="bold">RESET</text>
+<text x="258" y="624.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffd866" text-anchor="start" font-weight="normal">12</text>
+<text x="575.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 575.5 870)">P14/SEG22/RxD60</text>
+<text x="570.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">32</text>
+<text x="820" y="625.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P31/SEG5/OCD1A</text>
+<text x="802" y="624.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">49</text>
+<text x="575.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 575.5 290)">P80/SEG24</text>
+<text x="570.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">69</text>
+<text x="240" y="652.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P124/XT2</text>
+<text x="258" y="651.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">13</text>
+<text x="602.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 602.5 870)">P15/SEG21</text>
+<text x="597.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">33</text>
+<text x="820" y="652.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P32/SEG6/OCD1B</text>
+<text x="802" y="651.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">48</text>
+<text x="602.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 602.5 290)">P20/ANI0</text>
+<text x="597.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">68</text>
+<text x="240" y="679.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P123/XT1</text>
+<text x="258" y="678.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">14</text>
+<text x="629.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 629.5 870)">P16/SEG20</text>
+<text x="624.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">34</text>
+<text x="820" y="679.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P33/SEG7</text>
+<text x="802" y="678.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">47</text>
+<text x="629.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 629.5 290)">P21/ANI1</text>
+<text x="624.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">67</text>
+<text x="240" y="706.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8250df" text-anchor="end" font-weight="bold">FLMD0</text>
+<text x="258" y="705.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffd866" text-anchor="start" font-weight="normal">15</text>
+<text x="656.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 656.5 870)">P07/SEG19</text>
+<text x="651.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">35</text>
+<text x="820" y="706.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P34/SEG8</text>
+<text x="802" y="705.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">46</text>
+<text x="656.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 656.5 290)">P22/ANI2</text>
+<text x="651.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">66</text>
+<text x="240" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P122/X2/OCD0B</text>
+<text x="258" y="732.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">16</text>
+<text x="683.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 683.5 870)">P06/SEG18</text>
+<text x="678.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">36</text>
+<text x="820" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P35/SEG9</text>
+<text x="802" y="732.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">45</text>
+<text x="683.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 683.5 290)">P23/ANI3</text>
+<text x="678.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">65</text>
+<text x="240" y="760.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal">P121/X1/OCD0A</text>
+<text x="258" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">17</text>
+<text x="710.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 710.5 870)">P05/SEG17</text>
+<text x="705.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">37</text>
+<text x="820" y="760.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P36/SEG10</text>
+<text x="802" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">44</text>
+<text x="710.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 710.5 290)">P24/ANI4</text>
+<text x="705.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">64</text>
+<text x="240" y="787.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a6700" text-anchor="end" font-weight="bold">REGC</text>
+<text x="258" y="786.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffd866" text-anchor="start" font-weight="normal">18</text>
+<text x="737.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 737.5 870)">P04/SEG16</text>
+<text x="732.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">38</text>
+<text x="820" y="787.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P37/SEG11</text>
+<text x="802" y="786.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">43</text>
+<text x="737.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 737.5 290)">P25/ANI5</text>
+<text x="732.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">63</text>
+<text x="240" y="814.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="bold">VSS/EVSS</text>
+<text x="258" y="813.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffd866" text-anchor="start" font-weight="normal">19</text>
+<text x="764.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 764.5 870)">P03/SEG15</text>
+<text x="759.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">39</text>
+<text x="820" y="814.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P00/SEG12</text>
+<text x="802" y="813.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">42</text>
+<text x="764.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 764.5 290)">P26/ANI6</text>
+<text x="759.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">62</text>
+<text x="240" y="841.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#d9730d" text-anchor="end" font-weight="bold">VDD/EVDD</text>
+<text x="258" y="840.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffd866" text-anchor="start" font-weight="normal">20</text>
+<text x="791.5" y="870" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="end" font-weight="normal" transform="rotate(-90 791.5 870)">P02/SEG14</text>
+<text x="786.5" y="852" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">40</text>
+<text x="820" y="841.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal">P01/SEG13</text>
+<text x="802" y="840.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="end" font-weight="normal">41</text>
+<text x="791.5" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#24292f" text-anchor="start" font-weight="normal" transform="rotate(-90 791.5 290)">P27/ANI7</text>
+<text x="786.5" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">61</text>
+<text x="30" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">Destacados: 12 RESET (ativo baixo), 15 FLMD0, 18 REGC, 19 VSS, 20 VDD.</text>
+</svg>

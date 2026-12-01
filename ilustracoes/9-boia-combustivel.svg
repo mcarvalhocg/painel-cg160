@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+<rect x="0" y="0" width="760" height="330" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#24292f" text-anchor="start" font-weight="bold">Boia de combustível</text>
+<text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="normal">Valores do manual de serviços CG 160 (2015), pág. 4-41; conexão A – B do sensor</text>
+<rect x="90" y="110" width="70" height="150" rx="6" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+<rect x="94" y="114.0" width="62" height="142.0" rx="3" fill="#f0883e" stroke="none" stroke-width="2"/>
+<text x="185" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#24292f" text-anchor="start" font-weight="bold">CHEIO</text>
+<text x="185" y="202" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f6feb" text-anchor="start" font-weight="bold">7 – 9 Ω</text>
+<rect x="430" y="110" width="70" height="150" rx="6" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+<rect x="434" y="238.96" width="62" height="17.04" rx="3" fill="#f0883e" stroke="none" stroke-width="2"/>
+<text x="525" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#24292f" text-anchor="start" font-weight="bold">VAZIO</text>
+<text x="525" y="202" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f6feb" text-anchor="start" font-weight="bold">267 – 273 Ω</text>
+<text x="30" y="306" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">No simulador: resistência variável do pino 18 (AM/BR) ao GND. Ainda não testado no painel.</text>
+</svg>

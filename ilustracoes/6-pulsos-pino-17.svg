@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<rect x="0" y="0" width="900" height="480" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#24292f" text-anchor="start" font-weight="bold">Gerador de pulsos de velocidade</text>
+<text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57606a" text-anchor="start" font-weight="normal">PLANEJADO: ainda não montado. Medir antes a tensão do pino 17 em aberto</text>
+<rect x="50" y="170" width="180" height="200" rx="8" fill="#1b6e3c" stroke="#0b3d20" stroke-width="2"/>
+<text x="140" y="205" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold">Pico</text>
+<text x="215" y="246" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#fff" text-anchor="end" font-weight="bold">20  (GP15)</text>
+<text x="215" y="346" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#fff" text-anchor="end" font-weight="bold">GND</text>
+<rect x="690" y="110" width="170" height="260" rx="8" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="2"/>
+<text x="775" y="140" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#24292f" text-anchor="middle" font-weight="bold">Painel (CN1)</text>
+<text x="705" y="176" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9a6700" text-anchor="start" font-weight="bold">17  sinal VS</text>
+<text x="705" y="346" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="bold">4  GND</text>
+<circle cx="490" cy="240" r="48" fill="#fff" stroke="#24292f" stroke-width="2"/>
+<polyline points="230,240 470,240" fill="none" stroke="#d9730d" stroke-width="4" stroke-linejoin="round"/>
+<rect x="315.0" y="225.0" width="70" height="30" rx="0" fill="#fff8e1" stroke="#24292f" stroke-width="2"/>
+<text x="350" y="245" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="middle" font-weight="bold">1k</text>
+<polyline points="470,212 470,268" fill="none" stroke="#24292f" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="470,228 510,200 510,170 690,170" fill="none" stroke="#bf8700" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="470,252 510,280 510,340" fill="none" stroke="#24292f" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="510,280 494,276 503,264" fill="#24292f"/>
+<polyline points="230,340 690,340" fill="none" stroke="#24292f" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="510" cy="340" r="6" fill="#24292f" stroke="none" stroke-width="2"/>
+<text x="548" y="246" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">NPN (BC547…)</text>
+<text x="420" y="228" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">B</text>
+<text x="490" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">C</text>
+<text x="522" y="318" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24292f" text-anchor="start" font-weight="bold">E</text>
+<text x="50" y="430" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">O firmware para sozinho no limite de pulsos. Confira a pinagem do seu transistor.</text>
+</svg>
