@@ -34,3 +34,12 @@ Previsao para o chip 1 (17 ou 18 palavras avancadas): CONFIRMADA, 18. A base pre
 - 0x098/0x09A = valor + check: era 00FF/0000, passou a 01FF/0201 em algum momento depois do dump. Significado desconhecido.
 - 0x098 = tela selecionada: 00FF = TOTAL, 01FF = TRIP (byte alto = modo, byte baixo FF constante ate agora); 0x09A = check. Gravado na hora da troca (troca TRIP->TOTAL vista em 2026-12-01 00:21:15).
 - Testes 2026-12-01 (log testes-20261201-002229): 3 trocas de tela = 3 gravacoes imediatas em 0x098/0x09A. Zerar trip ja em 0: MCU le 0x104.. duas vezes e NAO regrava. Desligar sem rodar: nenhuma gravacao. Duas partidas (190 leituras cada).
+- 2026-12-03: na passagem 55089 -> 55090 o MCU leu 0x0BE, gravou UMA palavra, 0x0C0 = 06B4 (antes 06B3), e releu 0x0C0 ~1 s depois. Hodometro = 32 palavras, endereco 0x09C + 2*(km mod 32), indices impares invertidos. Menos de 1 km fica na RAM.
+
+## Hodometro decifrado (2026-12-03)
+- Palavra i (0..31) em 0x09C + 2*i, indices impares invertidos. Valor = bloco (km // 32) com o ultimo digito hexadecimal trocado pela tabela:
+  real 0 1 2 3 4 5 6 7 8 9 A B C D E F -> gravado 0 7 C B 6 1 A D 3 4 F 8 5 2 9 E (linear em XOR).
+- Palavras 0..(km mod 32) tem o bloco novo; as demais, o anterior. Uma palavra gravada por km inteiro.
+- Tabela tirada de 7 blocos observados (0536, 0537, 06B8-06BC). Duas previsoes feitas antes da medicao acertaram (06BB -> 06B8, 06BC -> 06B5).
+- `decodificar.py` le km, fracao, trip e tela de um dump. Confere os dois dumps: 55089 / 974,3 e 42726 / 1239,9.
+- Calibracao: ~34030 pulsos por km no sinal VS (pino 17).

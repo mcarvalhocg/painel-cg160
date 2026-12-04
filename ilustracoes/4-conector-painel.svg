@@ -66,6 +66,6 @@
 <circle cx="570" cy="675" r="20" fill="#8c959f" stroke="none" stroke-width="2"/>
 <text x="570" y="681" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
 <text x="635" y="681" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#24292f" text-anchor="start" font-weight="normal">+12 V bateria</text>
-<text x="60" y="752" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">Vermelho e preto: usados na bancada (2 = +12 V, 4 = GND). Amarelo: 17, próximo passo (ainda não ligado).</text>
+<text x="60" y="752" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">Vermelho e preto: usados na bancada (2 = +12 V, 4 = GND). Amarelo: 17, sinal de velocidade (ligado ao BC639; 5 V em aberto).</text>
 <text x="60" y="778" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#24292f" text-anchor="start" font-weight="normal">As demais funções vêm de PDF de terceiros e ainda não foram medidas. Não alimentar o pino 3.</text>
 </svg>

@@ -1,0 +1,13 @@
+# inicio 20:26:19.188 Hz=1000 pulsos=10000
+modo: tudo
+limite 10000
+PULSOS inicio 1000 Hz limite 10000
+267464460 R 0BE F94B
+267464507 N 180 0000
+267464562 W 0C0 06B4 (antes 06B3)
+267474460 D 000 0000
+268466949 R 0C0 06B4
+PULSOS fim: 10000
+PULSOS parado: 10000
+farejador leituras=192 gravacoes=1 perdidos=0 niveis=0 bordas CS=392 CLK=10466 DI=1224 DO=1242
+# fim 20:26:39.955

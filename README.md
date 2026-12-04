@@ -9,6 +9,7 @@
 | `leitor-93c66/` | Leitor da 93C66 com Raspberry Pi Pico (somente leitura), `.uf2` e script de captura |
 | `farejador-93c66/` | Farejador passivo do barramento e gerador de pulsos de velocidade; `teste.c` testa o decodificador no PC |
 | `farejador-93c66/capturas/` | Logs obtidos com o painel ligado |
+| `farejador-93c66/pulsos.ps1`, `rodar-km.ps1` | Gera pulsos de velocidade e registra o barramento |
 | `dumps/` | Dumps das duas EEPROMs e mapa da memória (`dumps/LEIA-ME.md`) |
 | `ilustracoes/` | Desenhos das ligações, dos pinos e dos dados extraídos dos PDFs ([ver](ilustracoes/LEIA-ME.md)) |
 
@@ -26,9 +27,10 @@ Ficam fora do repositório: fotos, manual de serviços, diagramas, pinagem em PD
 | Checksum dos blocos e dos registros | decifrado (falta o marcador `E` dos 10 registros) |
 | Trip (`0x104`) e fração de km (valor / 16384) | decifrados |
 | Tela TOTAL/TRIP (`0x098`) | decifrada; gravada a cada troca |
-| Hodômetro (`0x09C`–`0x0DB`) | rodízio de 32 contadores confirmado; código do último dígito em aberto |
+| Hodômetro (`0x09C`–`0x0DB`) | **decifrado**: 1 palavra por km, código do último dígito confirmado por 2 previsões (`dumps/decodificar.py`) |
 | Gravação com o painel parado | só a troca de tela gravou; ligar e desligar não gravaram |
-| Gravação com distância | ainda não observada (falta o transistor no pino 17) |
+| Gravação com distância | observada: só ao completar cada km; abaixo de 1 km fica na RAM e se perde ao desligar (pino 1 solto) |
+| Calibração | ~34.030 pulsos por km no pino 17 (BC639 + gerador no GP15) |
 
 ## Segurança elétrica
 - O firmware **leitor** aciona CS, CLK e DI. **Nunca** o ligue ao painel energizado.

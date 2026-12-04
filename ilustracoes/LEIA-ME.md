@@ -11,7 +11,7 @@ Desenhos feitos para este projeto (não são fotos). Para regerar: `python gerar
 ![Conector do painel](4-conector-painel.svg)
 ![RESET do MCU](5-mcu-reset.svg)
 
-## Planejado, ainda não montado
+## Gerador de pulsos (montado)
 ![Gerador de pulsos](6-pulsos-pino-17.svg)
 
 ## Dados extraídos dos PDFs

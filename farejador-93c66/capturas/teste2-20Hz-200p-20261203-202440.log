@@ -1,0 +1,8 @@
+# inicio 20:24:40.494 Hz=20 pulsos=200
+modo: tudo
+limite 200
+PULSOS inicio 20 Hz limite 200
+PULSOS fim: 200
+PULSOS parado: 200
+farejador leituras=190 gravacoes=0 perdidos=0 niveis=0 bordas CS=380 CLK=10260 DI=1194 DO=1220
+# fim 20:24:59.272
