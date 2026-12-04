@@ -286,4 +286,4 @@
 22:28:06 km gravado: 3270778505 W 0D8 06C6 (antes 06CB)
 22:28:23 km gravado: 3287820468 W 0DA F939 (antes F934)
 22:28:40 km gravado: 3304812321 W 09C 06C1 (antes 06C6)
-pulsos (lotes completos)=9760000  km gravados=288  posicao0=9  arquivo: C:\Users\Rubeus\OneDrive\Projetos Claude Code\Painel\farejador-93c66\capturas\rodar-km-20261203-210711.log
+pulsos (lotes completos)=9760000  km gravados=288  posicao0=9  arquivo: capturas\rodar-km-20261203-210711.log
