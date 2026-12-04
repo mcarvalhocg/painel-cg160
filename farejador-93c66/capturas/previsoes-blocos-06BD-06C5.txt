@@ -1,0 +1,12 @@
+# Previsoes registradas ANTES da rodagem (2026-12-03), pela tabela real->gravado 0 7 C B 6 1 A D 3 4 F 8 5 2 9 E
+bloco 06BD (km 55200) -> previsto 06B2
+bloco 06BE (km 55232) -> previsto 06B9
+bloco 06BF (km 55264) -> previsto 06BE
+bloco 06C0 (km 55296) -> previsto 06C0
+bloco 06C1 (km 55328) -> previsto 06C7
+bloco 06C2 (km 55360) -> previsto 06CC
+bloco 06C3 (km 55392) -> previsto 06CB
+bloco 06C4 (km 55424) -> previsto 06C6
+bloco 06C5 (km 55456) -> previsto 06C1
+# RESULTADO (rodagem 21:07-22:29): 9 de 9 previsoes confirmadas
+# 06BD->06B2 06BE->06B9 06BF->06BE 06C0->06C0 06C1->06C7 06C2->06CC 06C3->06CB 06C4->06C6 06C5->06C1

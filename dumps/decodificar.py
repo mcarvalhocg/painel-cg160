@@ -5,7 +5,7 @@ Somente leitura: este script nao gera nem altera dumps.
 import sys
 
 # Ultimo digito hexadecimal do bloco (km // 32), como gravado na EEPROM.
-# Observado em 2026-12-03 com o farejador: 6,7,8,9,A,B,C; o resto segue a mesma regra (XOR linear).
+# Confirmado nos 16 digitos em 2026-12-03 com o farejador (11 previsoes cegas certas). Regra linear em XOR.
 GRAVADO = [0x0, 0x7, 0xC, 0xB, 0x6, 0x1, 0xA, 0xD, 0x3, 0x4, 0xF, 0x8, 0x5, 0x2, 0x9, 0xE]
 REAL = {g: r for r, g in enumerate(GRAVADO)}
 

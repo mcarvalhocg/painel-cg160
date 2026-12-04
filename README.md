@@ -27,7 +27,7 @@ Ficam fora do repositório: fotos, manual de serviços, diagramas, pinagem em PD
 | Checksum dos blocos e dos registros | decifrado (falta o marcador `E` dos 10 registros) |
 | Trip (`0x104`) e fração de km (valor / 16384) | decifrados |
 | Tela TOTAL/TRIP (`0x098`) | decifrada; gravada a cada troca |
-| Hodômetro (`0x09C`–`0x0DB`) | **decifrado**: 1 palavra por km, código do último dígito confirmado por 2 previsões (`dumps/decodificar.py`) |
+| Hodômetro (`0x09C`–`0x0DB`) | **decifrado**: 1 palavra por km, código confirmado nos 16 dígitos por 11 previsões (`dumps/decodificar.py`) |
 | Gravação com o painel parado | só a troca de tela gravou; ligar e desligar não gravaram |
 | Gravação com distância | observada: só ao completar cada km; abaixo de 1 km fica na RAM e se perde ao desligar (pino 1 solto) |
 | Calibração | ~34.030 pulsos por km no pino 17 (BC639 + gerador no GP15) |

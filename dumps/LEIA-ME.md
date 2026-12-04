@@ -40,6 +40,6 @@ Previsao para o chip 1 (17 ou 18 palavras avancadas): CONFIRMADA, 18. A base pre
 - Palavra i (0..31) em 0x09C + 2*i, indices impares invertidos. Valor = bloco (km // 32) com o ultimo digito hexadecimal trocado pela tabela:
   real 0 1 2 3 4 5 6 7 8 9 A B C D E F -> gravado 0 7 C B 6 1 A D 3 4 F 8 5 2 9 E (linear em XOR).
 - Palavras 0..(km mod 32) tem o bloco novo; as demais, o anterior. Uma palavra gravada por km inteiro.
-- Tabela tirada de 7 blocos observados (0536, 0537, 06B8-06BC). Duas previsoes feitas antes da medicao acertaram (06BB -> 06B8, 06BC -> 06B5).
+- Tabela confirmada nos 16 digitos: 7 blocos usados para monta-la (0536, 0537, 06B8-06BC) e 11 previsoes feitas antes da medicao, todas certas (06BB, 06BC e 06BD-06C5, inclusive o vai-um 06BF -> 06C0).
 - `decodificar.py` le km, fracao, trip e tela de um dump. Confere os dois dumps: 55089 / 974,3 e 42726 / 1239,9.
 - Calibracao: ~34030 pulsos por km no sinal VS (pino 17).
