@@ -37,4 +37,4 @@ finally {
     if ($sp.IsOpen) { $sp.Write("x"); Start-Sleep -Milliseconds 300; $rest = $sp.ReadExisting(); if ($w) { $w.Write($rest) }; $sp.Close() }
     if ($w) { $w.WriteLine("# fim " + (Get-Date -Format "HH:mm:ss.fff") + " pulsos_aprox=$total kms=$kms zeros=$zeros"); $w.Close() }
 }
-"pulsos (lotes completos)=$total  km gravados=$kms  posicao0=$zeros  arquivo: $arq"
+"pulsos (lotes completos)=$total  km gravados=$kms  posicao0=$zeros  arquivo: capturas\197121Split-Path $arq -Leaf)"
