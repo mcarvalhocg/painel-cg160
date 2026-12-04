@@ -11,6 +11,7 @@
 | `farejador-93c66/capturas/` | Logs obtidos com o painel ligado |
 | `farejador-93c66/pulsos.ps1`, `rodar-km.ps1` | Gera pulsos de velocidade e registra o barramento |
 | `dumps/` | Dumps das duas EEPROMs e mapa da memória (`dumps/LEIA-ME.md`) |
+| `dumps/decodificar.py`, `verificar.py` | Leem km/trip/tela de um dump e conferem a integridade dos checksums (somente leitura) |
 | `ilustracoes/` | Desenhos das ligações, dos pinos e dos dados extraídos dos PDFs ([ver](ilustracoes/LEIA-ME.md)) |
 
 Ficam fora do repositório: fotos, manual de serviços, diagramas, pinagem em PDF e manual do MCU (R01UH0009EJ0300, Renesas 78K0/Dx2).

@@ -1,0 +1,7 @@
+Hz      kms   int.med(s) pulsos/km   km/h_efet   situacao
+1000    7     34,134    34134       105,5       ok
+2000    6     17,142    34284       210         ok
+3000    0     0         0           0           sem gravacao
+4000    0     0         0           0           sem gravacao
+6000    0     0         0           0           sem gravacao
+8000    0     0         0           0           sem gravacao

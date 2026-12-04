@@ -26,4 +26,4 @@ finally {
     if ($w) { $w.Close() }
     if ($sp.IsOpen) { $sp.Close() }
 }
-"arquivo: $arq"
+"arquivo: capturas\197121Split-Path $arq -Leaf)"

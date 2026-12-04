@@ -62,7 +62,7 @@ int main(void) {
             if (c >= '0' && c <= '9') { if (num < 100000) num = num * 10 + (c - '0'); continue; }
             if (c == 13 || c == 10) {
                 if (pc == 'n' && num >= 1 && num <= 20000) { limit_p = num; printf("limite %lu\n", (unsigned long)num); }
-                else if (pc == 'f' && num >= 1 && num <= 2000) { printf("PULSOS inicio %lu Hz limite %lu\n", (unsigned long)num, (unsigned long)limit_p); pulse_start(num); was = true; }
+                else if (pc == 'f' && num >= 1 && num <= 20000) { printf("PULSOS inicio %lu Hz limite %lu\n", (unsigned long)num, (unsigned long)limit_p); pulse_start(num); was = true; }
                 else printf("valor invalido\n");
                 pc = 0; continue;
             }
